@@ -8,11 +8,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Vansh777-pal/LeetCode-DSA-Problems/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Vansh777-pal/LeetCode-DSA-Problems/tree/master/0009-palindrome-number) |
+| [0204-count-primes](https://github.com/Vansh777-pal/LeetCode-DSA-Problems/tree/master/0204-count-primes) |
 | [0507-perfect-number](https://github.com/Vansh777-pal/LeetCode-DSA-Problems/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Vansh777-pal/LeetCode-DSA-Problems/tree/master/0509-fibonacci-number) |
 ## Array
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Vansh777-pal/LeetCode-DSA-Problems/tree/master/0204-count-primes) |
 | [0704-binary-search](https://github.com/Vansh777-pal/LeetCode-DSA-Problems/tree/master/0704-binary-search) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Vansh777-pal/LeetCode-DSA-Problems/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [3903-smallest-stable-index-i](https://github.com/Vansh777-pal/LeetCode-DSA-Problems/tree/master/3903-smallest-stable-index-i) |
@@ -83,4 +85,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3903-smallest-stable-index-i](https://github.com/Vansh777-pal/LeetCode-DSA-Problems/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Vansh777-pal/LeetCode-DSA-Problems/tree/master/3904-smallest-stable-index-ii) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Vansh777-pal/LeetCode-DSA-Problems/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Vansh777-pal/LeetCode-DSA-Problems/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Vansh777-pal/LeetCode-DSA-Problems/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Vansh777-pal/LeetCode-DSA-Problems/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Vansh777-pal/LeetCode-DSA-Problems/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
